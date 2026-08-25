@@ -8,10 +8,10 @@ crosses, clothing, shoes and custom orders.
 - Tailwind CSS v4
 - Cart lives in the browser (localStorage) — no database, no monthly fees
 - Checkout via WhatsApp (no payment gateway fees)
-- Deployed free on Vercel
+- Deployed free on GitHub Pages
 
-## Live Preview
-Dev server: http://localhost:4011
+## LIVE SITE
+https://destan1.github.io/heartscreations-web/
 
 ## Running locally
 ```bash
@@ -20,31 +20,24 @@ npm run dev
 ```
 Open http://localhost:3000
 
-## Building for production
-```bash
-npm run build
-npm run start
-```
+## How deployment works
+The site is deployed on GitHub Pages (free). When you push to the master
+branch, GitHub Actions automatically builds and deploys the site.
 
-## Deploying to Vercel (FREE — $0/month)
-
-The code is on GitHub: https://github.com/Destan1/heartscreations-web
-
-1. Go to vercel.com → Sign Up (free, use GitHub login — one click)
-2. Click "Add New" → "Project"
-3. Click "Import Git Repository" → select "Destan1/heartscreations-web"
-4. Click "Deploy" — that's it. Vercel auto-detects Next.js.
-5. You get a free URL like heartscreations-web.vercel.app
+- Repo: https://github.com/Destan1/heartscreations-web
+- Live: https://destan1.github.io/heartscreations-web/
 
 ## Connecting heartscreations.shop (GoDaddy domain)
-1. Vercel dashboard → your project → Settings → Domains → Add Domain
-2. Enter heartscreations.shop
-3. Vercel gives you DNS records to add in GoDaddy:
-   - Go to GoDaddy → DNS Management for heartscreations.shop
-   - Add an A record: @ → 76.76.21.21 (Vercel's IP)
-   - Add a CNAME: www → cname.vercel-dns.com
-4. SSL is automatic and free (Let's Encrypt via Vercel)
-5. Wait 10-30 min for DNS to propagate. Done.
+1. Go to the GitHub repo → Settings → Pages → Custom domain
+2. Enter heartscreations.shop and click Save
+3. In GoDaddy, go to DNS Management for heartscreations.shop and add:
+   - A record: @ (host) → 185.199.108.153 (GitHub Pages IP)
+   - A record: @ → 185.199.109.153
+   - A record: @ → 185.199.110.153
+   - A record: @ → 185.199.111.153
+   - CNAME: www (host) → destan1.github.io (value)
+4. Back in GitHub Pages settings, check "Enforce HTTPS" (free SSL)
+5. Wait 10-30 min for DNS to propagate. heartscreations.shop will be live.
 
 ## Editing products (no code skills needed)
 Open src/lib/products.ts. Each product is one block:
