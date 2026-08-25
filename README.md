@@ -10,6 +10,9 @@ crosses, clothing, shoes and custom orders.
 - Checkout via WhatsApp (no payment gateway fees)
 - Deployed free on Vercel
 
+## Live Preview
+Dev server: http://localhost:4011
+
 ## Running locally
 ```bash
 npm install
@@ -24,12 +27,14 @@ npm run start
 ```
 
 ## Deploying to Vercel (FREE — $0/month)
-1. Go to vercel.com → Sign Up (free, GitHub or email)
-2. Upload this project:
-   - Option A: Push to GitHub, then "Import Git Repository" in Vercel
-   - Option B: Run `vercel` in this folder from the terminal (needs `npm i -g vercel`)
-3. Vercel auto-detects Next.js — just click Deploy.
-4. You get a free URL like heartscreations.vercel.app
+
+The code is on GitHub: https://github.com/Destan1/heartscreations-web
+
+1. Go to vercel.com → Sign Up (free, use GitHub login — one click)
+2. Click "Add New" → "Project"
+3. Click "Import Git Repository" → select "Destan1/heartscreations-web"
+4. Click "Deploy" — that's it. Vercel auto-detects Next.js.
+5. You get a free URL like heartscreations-web.vercel.app
 
 ## Connecting heartscreations.shop (GoDaddy domain)
 1. Vercel dashboard → your project → Settings → Domains → Add Domain
@@ -65,7 +70,7 @@ code edits). Photos from her phone work fine — just rename them and upload.
 Keep photos under ~500KB for fast loading.
 
 ## WhatsApp checkout
-The number is set in src/lib/products.ts (WHATSAPP_NUMBER).
+The number is set in src/lib/products.ts (WHATSAPP_NUMBER = "27737603715").
 Checkout sends the full itemized cart to her WhatsApp — she confirms delivery
 and payment personally. No payment gateway fees, no monthly SaaS costs.
 
